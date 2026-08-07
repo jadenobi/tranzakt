@@ -800,7 +800,7 @@ const Home: React.FC = () => {
                   <div className="space-y-4">
                     {[
                       { label: 'Monthly Fees',       them: '$15/mo', us: 'Free', win: true },
-                      { label: 'APY on Savings',     them: '0.01%',  us: '5.20%', win: true },
+                      { label: 'APY on Savings',     them: '0.01%',  us: '4.85%', win: true },
                       { label: 'Foreign Txn Fees',   them: '3%',     us: 'None',  win: true },
                       { label: 'ATM Network',        them: '3K',     us: '55K+',  win: true },
                     ].map((row) => (
