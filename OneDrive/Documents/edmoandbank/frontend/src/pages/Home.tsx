@@ -527,7 +527,7 @@ const Home: React.FC = () => {
                 <h3 className="text-green-400 font-bold tracking-wider text-xs uppercase mb-1">Low Risk</h3>
                 <h4 className="text-2xl font-display font-bold text-white mb-2">Starter Yield Vault</h4>
                 <div className="flex items-end gap-1 mb-6">
-                  <span className="text-4xl font-black text-white">8.5%</span>
+                  <span className="text-4xl font-black text-white">4.25%</span>
                   <span className="text-sm text-slate-400 font-medium mb-1">APY</span>
                 </div>
                 <p className="text-sm text-slate-400 mb-6 leading-relaxed flex-1">
@@ -548,7 +548,7 @@ const Home: React.FC = () => {
                 <h3 className="text-blue-400 font-bold tracking-wider text-xs uppercase mb-1">Medium Risk</h3>
                 <h4 className="text-2xl font-display font-bold text-white mb-2">Apex Capital Growth</h4>
                 <div className="flex items-end gap-1 mb-6">
-                  <span className="text-4xl font-black text-white">15.2%</span>
+                  <span className="text-4xl font-black text-white">6.50%</span>
                   <span className="text-sm text-slate-400 font-medium mb-1">APY</span>
                 </div>
                 <p className="text-sm text-slate-400 mb-6 leading-relaxed flex-1">
@@ -570,7 +570,7 @@ const Home: React.FC = () => {
                 <h3 className="text-amber-400 font-bold tracking-wider text-xs uppercase mb-1 mt-2">High Risk</h3>
                 <h4 className="text-2xl font-display font-bold text-white mb-2">Crypto Whale Fund</h4>
                 <div className="flex items-end gap-1 mb-6">
-                  <span className="text-4xl font-black text-amber-400">25.8%</span>
+                  <span className="text-4xl font-black text-amber-400">8.10%</span>
                   <span className="text-sm text-amber-500/60 font-medium mb-1">APY</span>
                 </div>
                 <p className="text-sm text-slate-300 mb-6 leading-relaxed flex-1">
@@ -591,7 +591,7 @@ const Home: React.FC = () => {
                 <h3 className="text-violet-400 font-bold tracking-wider text-xs uppercase mb-1">Very High Risk</h3>
                 <h4 className="text-2xl font-display font-bold text-white mb-2">Prestige Platinum</h4>
                 <div className="flex items-end gap-1 mb-6">
-                  <span className="text-4xl font-black text-white">35.4%</span>
+                  <span className="text-4xl font-black text-white">9.75%</span>
                   <span className="text-sm text-slate-400 font-medium mb-1">APY</span>
                 </div>
                 <p className="text-sm text-slate-400 mb-6 leading-relaxed flex-1">
@@ -652,21 +652,21 @@ const Home: React.FC = () => {
 
                   <h3 className="font-display text-3xl font-bold text-white mb-4 tracking-tight">Prestige Loan Services</h3>
                   <p className="text-slate-400 leading-relaxed mb-8 text-base">
-                    Borrow up to <span className="text-white font-semibold">$250,000</span> instantly with interest rates starting as low as <span className="text-emerald-400 font-bold">3.99% APR</span>. Complete our 2-minute KYC verification, choose your repayment terms, and receive funds directly in your Priority Checking account in real-time.
+                    Borrow up to <span className="text-white font-semibold">$100,000</span> with interest rates starting at a competitive <span className="text-emerald-400 font-bold">6.99% APR</span>. Subject to standard credit approval and underwriting, you can choose your repayment terms and receive funds in 1-2 business days.
                   </p>
 
                   <div className="grid grid-cols-3 gap-4 mb-8">
                     <div className="p-4 rounded-xl bg-white/3 border border-white/5 text-center">
                       <p className="text-xs text-slate-500 uppercase tracking-widest mb-1">Rates From</p>
-                      <p className="text-xl font-bold text-emerald-400">3.99%</p>
+                      <p className="text-xl font-bold text-emerald-400">6.99%</p>
                     </div>
                     <div className="p-4 rounded-xl bg-white/3 border border-white/5 text-center">
                       <p className="text-xs text-slate-500 uppercase tracking-widest mb-1">Max Borrow</p>
-                      <p className="text-xl font-bold text-white">$250K</p>
+                      <p className="text-xl font-bold text-white">$100K</p>
                     </div>
                     <div className="p-4 rounded-xl bg-white/3 border border-white/5 text-center">
                       <p className="text-xs text-slate-500 uppercase tracking-widest mb-1">Decision</p>
-                      <p className="text-xl font-bold text-white">2 Mins</p>
+                      <p className="text-xl font-bold text-white">24 Hours</p>
                     </div>
                   </div>
 
@@ -687,7 +687,7 @@ const Home: React.FC = () => {
                       <div className="w-5 h-5 rounded-full bg-emerald-500/10 flex items-center justify-center flex-shrink-0">
                         <Check size={12} className="text-emerald-400" />
                       </div>
-                      Instant automated score checks & soft pull approval
+                      Standard automated score checks & underwriting approval
                     </li>
                   </ul>
                 </div>
@@ -730,7 +730,7 @@ const Home: React.FC = () => {
                   <div className="grid grid-cols-3 gap-4 mb-8">
                     <div className="p-4 rounded-xl bg-white/3 border border-white/5 text-center">
                       <p className="text-xs text-slate-500 uppercase tracking-widest mb-1">Average Yield</p>
-                      <p className="text-xl font-bold text-violet-400">14.6% APY</p>
+                      <p className="text-xl font-bold text-violet-400">6.5% APY</p>
                     </div>
                     <div className="p-4 rounded-xl bg-white/3 border border-white/5 text-center">
                       <p className="text-xs text-slate-500 uppercase tracking-widest mb-1">Minimum Invest</p>
