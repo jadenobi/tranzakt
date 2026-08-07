@@ -111,7 +111,7 @@ export const Footer: React.FC = () => {
 
         {/* ── Contact Row ──────────────────────────────────────────── */}
         <div className="border-t border-white/5 py-8">
-          <div className="grid sm:grid-cols-3 gap-6">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
             <div className="flex items-center gap-3">
               <div className="w-10 h-10 rounded-xl bg-emerald-500/10 flex items-center justify-center text-emerald-400 flex-shrink-0">
                 <Phone size={16} />
@@ -139,15 +139,25 @@ export const Footer: React.FC = () => {
                 <p className="text-sm text-white font-semibold">120 Wall Street, Floor 14<br />New York, NY 10005</p>
               </div>
             </div>
+            <div className="flex items-center gap-3">
+              <div className="w-10 h-10 rounded-xl bg-amber-500/10 flex items-center justify-center text-amber-400 flex-shrink-0">
+                <MapPin size={16} />
+              </div>
+              <div>
+                <p className="text-xs text-slate-600 font-medium uppercase tracking-wider">Global Branches</p>
+                <p className="text-sm text-white font-semibold">London, UK<br />Tokyo, JP</p>
+              </div>
+            </div>
           </div>
         </div>
 
         {/* ── Bottom Bar ───────────────────────────────────────────── */}
         <div className="border-t border-white/5 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
-            <div className="text-xs text-slate-600 text-center md:text-left">
+            <div className="text-xs text-slate-600 text-center md:text-left max-w-2xl">
               <p>© {new Date().getFullYear()} EdmoandBank. All rights reserved.</p>
-              <p className="mt-1">Banking services provided by Partner Bank, Member FDIC. EdmoandBank is a financial technology company, not a bank.<br />Equal Housing Opportunity · NMLS #123456</p>
+              <p className="mt-1">Banking services provided by Partner Bank, Member FDIC. EdmoandBank is a financial technology company, not a bank. Equal Housing Opportunity · NMLS #123456</p>
+              <p className="mt-1 italic">EdmoandBank is an independent financial company and is not affiliated, associated, or connected with Edmond de Rothschild Group.</p>
             </div>
 
             <div className="flex flex-wrap gap-4 text-xs text-slate-600 justify-center">

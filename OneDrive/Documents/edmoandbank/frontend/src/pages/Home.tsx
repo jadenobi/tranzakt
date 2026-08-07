@@ -15,30 +15,9 @@ import {
 const Counter: React.FC<{ end: number; prefix?: string; suffix?: string; decimals?: number }> = ({
   end, prefix = '', suffix = '', decimals = 0
 }) => {
-  const ref = useRef<HTMLSpanElement>(null);
-  const inView = useInView(ref, { once: true, margin: '-80px' });
-  const [current, setCurrent] = useState(0);
-
-  useEffect(() => {
-    if (!inView) return;
-    let start = 0;
-    const duration = 2000;
-    const startTime = performance.now();
-    const step = (now: number) => {
-      const elapsed = now - startTime;
-      const progress = Math.min(elapsed / duration, 1);
-      const eased = 1 - Math.pow(1 - progress, 3);
-      start = eased * end;
-      setCurrent(start);
-      if (progress < 1) requestAnimationFrame(step);
-      else setCurrent(end);
-    };
-    requestAnimationFrame(step);
-  }, [inView, end]);
-
   return (
-    <span ref={ref}>
-      {prefix}{current.toFixed(decimals)}{suffix}
+    <span>
+      {prefix}{end.toFixed(decimals)}{suffix}
     </span>
   );
 };
